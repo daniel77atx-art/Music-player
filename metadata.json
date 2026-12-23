@@ -1,0 +1,6 @@
+{
+  "name": "ChromaPulse",
+  "description": "Psychedelic music player with reactive visualizers, playlists, offline playback, streaming, built-in equalizer, and social sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
